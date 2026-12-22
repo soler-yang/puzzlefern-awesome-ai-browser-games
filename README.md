@@ -59,6 +59,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [Nonogram](https://www.aigameshare.com/games/nonogram) - Fill grids from row and column clues to reveal pixel pictures, with 370+ puzzles that are solvable by logic alone. Built with Claude Fable 5.1 · HTML5.
 - [Shadow Opera](https://www.aigameshare.com/games/shadow-opera) - Rotate carvings and move a lantern so load-bearing shadows carry you across each act of a shadow-puppet puzzle. Built with Claude Fable 5 · Three.js.
 - [Sokoban](https://www.aigameshare.com/games/sokoban) - Push crates onto goals across 123 levels, each checked by a solver, with undo and optimal-push hints. Built with Claude Fable 5.1 · PixiJS.
+- [TrioNine](https://trionine.day/) - Group nine words into three connected sets of three across daily and practice boards, with hints, explanations and six interactive tutorials. Built with AI-assisted drafting and code, model not stated ([source](https://trionine.day/about/)).
 - [WenWare](https://wen-ware.com/) - Guess where and when a historical scene took place in a GeoGuessr-style game. Vibe Jam 2026 bronze; model not stated by the author.
 
 ### Card & Board
